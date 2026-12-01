@@ -21,6 +21,8 @@ python -m agent status     # følg kravene (mocken simulerer én dag per sekund)
 python -m agent reset      # start på nytt
 ```
 
+Demo-GIF-en lages fra demo/demo.tape med `vhs demo/demo.tape`.
+
 Andre varianter:
 
 ```bash

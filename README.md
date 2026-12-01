@@ -23,6 +23,8 @@ python -m agent status     # follow the claims (the mock simulates one day per s
 python -m agent reset      # start over
 ```
 
+The demo GIF is generated from demo/demo.tape with `vhs demo/demo.tape`.
+
 Other options:
 
 ```bash
