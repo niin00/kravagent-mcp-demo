@@ -1,0 +1,1240 @@
+{
+  "source": "fiktivt regnskapsuttrekk (Fiken/Tripletex-lignende format)",
+  "as_of": "2026-12-01",
+  "creditor": {
+    "name": "Fjellvind Kontorservice AS",
+    "org_no": "977770009"
+  },
+  "customers": [
+    {
+      "customer_id": "C01",
+      "name": "Bergen Byggrådgivning AS",
+      "org_no": "912340007",
+      "email": "faktura@bergen.example",
+      "phone": "+47 42867825",
+      "address": "Strandgaten 36, Bergen",
+      "customer_since": "2019-03-01"
+    },
+    {
+      "customer_id": "C02",
+      "name": "Solsiden Kafé AS",
+      "org_no": "912419193",
+      "email": "faktura@solsiden.example",
+      "phone": "+47 45108603",
+      "address": "Kong Oscars gate 18, Bergen",
+      "customer_since": "2023-06-15"
+    },
+    {
+      "customer_id": "C03",
+      "name": "Havbris Eiendom AS",
+      "org_no": "912498387",
+      "email": "faktura@havbris.example",
+      "phone": "+47 42719583",
+      "address": "Strandgaten 76, Bergen",
+      "customer_since": "2022-01-10"
+    },
+    {
+      "customer_id": "C04",
+      "name": "Nordkapp Logistikk AS",
+      "org_no": "912577570",
+      "email": "faktura@nordkapp.example",
+      "phone": "+47 48078673",
+      "address": "Strandgaten 4, Bergen",
+      "customer_since": "2020-09-01"
+    },
+    {
+      "customer_id": "C05",
+      "name": "Tind Media AS",
+      "org_no": "912656764",
+      "email": "faktura@tind.example",
+      "phone": "+47 42571945",
+      "address": "Kong Oscars gate 30, Bergen",
+      "customer_since": "2024-02-01"
+    },
+    {
+      "customer_id": "C06",
+      "name": "Fjordkanten Tannklinikk AS",
+      "org_no": "912735958",
+      "email": "faktura@fjordkanten.example",
+      "phone": "+47 49478454",
+      "address": "Strandgaten 72, Bergen",
+      "customer_since": "2021-05-20"
+    },
+    {
+      "customer_id": "C07",
+      "name": "Kvitfjell Arkitekter AS",
+      "org_no": "912815145",
+      "email": "faktura@kvitfjell.example",
+      "phone": "+47 44335942",
+      "address": "Nygårdsgaten 29, Bergen",
+      "customer_since": "2022-08-01"
+    },
+    {
+      "customer_id": "C08",
+      "name": "Lyngen Regnskap AS",
+      "org_no": "912894339",
+      "email": "faktura@lyngen.example",
+      "phone": "+47 48536477",
+      "address": "Torgallmenningen 1, Bergen",
+      "customer_since": "2023-11-01"
+    },
+    {
+      "customer_id": "C09",
+      "name": "Elvebredden Barnehage SA",
+      "org_no": "912973522",
+      "email": "faktura@elvebredden.example",
+      "phone": "+47 43678638",
+      "address": "Nygårdsgaten 44, Bergen",
+      "customer_since": "2018-08-15"
+    },
+    {
+      "customer_id": "C10",
+      "name": "Stryn Transport AS",
+      "org_no": "913052714",
+      "email": "faktura@stryn.example",
+      "phone": "+47 45661907",
+      "address": "Kong Oscars gate 28, Bergen",
+      "customer_since": "2021-03-01"
+    },
+    {
+      "customer_id": "C11",
+      "name": "Mjøsa Blomster",
+      "org_no": "913131908",
+      "email": "faktura@mjosa.example",
+      "phone": "+47 46647119",
+      "address": "Strandgaten 12, Bergen",
+      "customer_since": "2025-02-01"
+    }
+  ],
+  "invoices": [
+    {
+      "invoice_no": "F-10001",
+      "customer_id": "C01",
+      "issue_date": "2026-08-31",
+      "due_date": "2026-09-14",
+      "amount": 49900.0,
+      "paid_date": "2026-09-15",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10002",
+      "customer_id": "C01",
+      "issue_date": "2026-07-30",
+      "due_date": "2026-08-13",
+      "amount": 47200.0,
+      "paid_date": "2026-08-15",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10003",
+      "customer_id": "C01",
+      "issue_date": "2026-06-28",
+      "due_date": "2026-07-12",
+      "amount": 42600.0,
+      "paid_date": "2026-07-15",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10004",
+      "customer_id": "C01",
+      "issue_date": "2026-05-27",
+      "due_date": "2026-06-10",
+      "amount": 68900.0,
+      "paid_date": "2026-06-12",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10005",
+      "customer_id": "C01",
+      "issue_date": "2026-04-25",
+      "due_date": "2026-05-09",
+      "amount": 59200.0,
+      "paid_date": "2026-05-11",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10006",
+      "customer_id": "C01",
+      "issue_date": "2026-03-24",
+      "due_date": "2026-04-07",
+      "amount": 67700.0,
+      "paid_date": "2026-04-09",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10007",
+      "customer_id": "C01",
+      "issue_date": "2026-02-20",
+      "due_date": "2026-03-06",
+      "amount": 40800.0,
+      "paid_date": "2026-03-07",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10008",
+      "customer_id": "C01",
+      "issue_date": "2026-01-19",
+      "due_date": "2026-02-02",
+      "amount": 60300.0,
+      "paid_date": "2026-02-04",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10009",
+      "customer_id": "C01",
+      "issue_date": "2025-12-18",
+      "due_date": "2026-01-01",
+      "amount": 66700.0,
+      "paid_date": "2026-01-03",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10010",
+      "customer_id": "C01",
+      "issue_date": "2025-11-16",
+      "due_date": "2025-11-30",
+      "amount": 67100.0,
+      "paid_date": "2025-11-30",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10011",
+      "customer_id": "C01",
+      "issue_date": "2025-10-15",
+      "due_date": "2025-10-29",
+      "amount": 66000.0,
+      "paid_date": "2025-10-30",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10012",
+      "customer_id": "C01",
+      "issue_date": "2025-09-13",
+      "due_date": "2025-09-27",
+      "amount": 43900.0,
+      "paid_date": "2025-09-29",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10013",
+      "customer_id": "C01",
+      "issue_date": "2025-08-12",
+      "due_date": "2025-08-26",
+      "amount": 61700.0,
+      "paid_date": "2025-08-27",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10014",
+      "customer_id": "C01",
+      "issue_date": "2025-07-11",
+      "due_date": "2025-07-25",
+      "amount": 61100.0,
+      "paid_date": "2025-07-28",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10015",
+      "customer_id": "C02",
+      "issue_date": "2026-08-20",
+      "due_date": "2026-09-03",
+      "amount": 7700.0,
+      "paid_date": "2026-09-08",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10016",
+      "customer_id": "C02",
+      "issue_date": "2026-07-07",
+      "due_date": "2026-07-21",
+      "amount": 6400.0,
+      "paid_date": "2026-07-25",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10017",
+      "customer_id": "C02",
+      "issue_date": "2026-05-25",
+      "due_date": "2026-06-08",
+      "amount": 9400.0,
+      "paid_date": "2026-06-10",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10018",
+      "customer_id": "C02",
+      "issue_date": "2026-04-11",
+      "due_date": "2026-04-25",
+      "amount": 8300.0,
+      "paid_date": "2026-04-29",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10019",
+      "customer_id": "C02",
+      "issue_date": "2026-02-26",
+      "due_date": "2026-03-12",
+      "amount": 8700.0,
+      "paid_date": "2026-03-16",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10020",
+      "customer_id": "C02",
+      "issue_date": "2026-01-14",
+      "due_date": "2026-01-28",
+      "amount": 5500.0,
+      "paid_date": "2026-02-02",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10021",
+      "customer_id": "C02",
+      "issue_date": "2025-12-01",
+      "due_date": "2025-12-15",
+      "amount": 7100.0,
+      "paid_date": "2025-12-20",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10022",
+      "customer_id": "C02",
+      "issue_date": "2025-10-18",
+      "due_date": "2025-11-01",
+      "amount": 5500.0,
+      "paid_date": "2025-11-02",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10023",
+      "customer_id": "C02",
+      "issue_date": "2025-09-05",
+      "due_date": "2025-09-19",
+      "amount": 8500.0,
+      "paid_date": "2025-09-24",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10024",
+      "customer_id": "C02",
+      "issue_date": "2025-07-23",
+      "due_date": "2025-08-06",
+      "amount": 6200.0,
+      "paid_date": "2025-08-09",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10025",
+      "customer_id": "C03",
+      "issue_date": "2026-08-10",
+      "due_date": "2026-08-24",
+      "amount": 32600.0,
+      "paid_date": "2026-08-27",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10026",
+      "customer_id": "C03",
+      "issue_date": "2026-06-18",
+      "due_date": "2026-07-02",
+      "amount": 23600.0,
+      "paid_date": "2026-07-14",
+      "reminders_sent": 1
+    },
+    {
+      "invoice_no": "F-10027",
+      "customer_id": "C03",
+      "issue_date": "2026-04-25",
+      "due_date": "2026-05-09",
+      "amount": 30700.0,
+      "paid_date": "2026-05-25",
+      "reminders_sent": 1
+    },
+    {
+      "invoice_no": "F-10028",
+      "customer_id": "C03",
+      "issue_date": "2026-03-03",
+      "due_date": "2026-03-17",
+      "amount": 34400.0,
+      "paid_date": "2026-04-03",
+      "reminders_sent": 1
+    },
+    {
+      "invoice_no": "F-10029",
+      "customer_id": "C03",
+      "issue_date": "2026-01-09",
+      "due_date": "2026-01-23",
+      "amount": 27500.0,
+      "paid_date": "2026-01-30",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10030",
+      "customer_id": "C03",
+      "issue_date": "2025-11-16",
+      "due_date": "2025-11-30",
+      "amount": 39000.0,
+      "paid_date": "2025-12-14",
+      "reminders_sent": 1
+    },
+    {
+      "invoice_no": "F-10031",
+      "customer_id": "C03",
+      "issue_date": "2025-09-24",
+      "due_date": "2025-10-08",
+      "amount": 34600.0,
+      "paid_date": "2025-10-23",
+      "reminders_sent": 1
+    },
+    {
+      "invoice_no": "F-10032",
+      "customer_id": "C03",
+      "issue_date": "2025-08-02",
+      "due_date": "2025-08-16",
+      "amount": 36500.0,
+      "paid_date": "2025-08-31",
+      "reminders_sent": 1
+    },
+    {
+      "invoice_no": "F-10033",
+      "customer_id": "C04",
+      "issue_date": "2026-09-04",
+      "due_date": "2026-09-18",
+      "amount": 33200.0,
+      "paid_date": "2026-09-24",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10034",
+      "customer_id": "C04",
+      "issue_date": "2026-08-07",
+      "due_date": "2026-08-21",
+      "amount": 31700.0,
+      "paid_date": "2026-08-27",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10035",
+      "customer_id": "C04",
+      "issue_date": "2026-07-10",
+      "due_date": "2026-07-24",
+      "amount": 29400.0,
+      "paid_date": "2026-07-27",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10036",
+      "customer_id": "C04",
+      "issue_date": "2026-06-12",
+      "due_date": "2026-06-26",
+      "amount": 25500.0,
+      "paid_date": "2026-07-03",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10037",
+      "customer_id": "C04",
+      "issue_date": "2026-05-14",
+      "due_date": "2026-05-28",
+      "amount": 33200.0,
+      "paid_date": "2026-05-29",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10038",
+      "customer_id": "C04",
+      "issue_date": "2026-04-16",
+      "due_date": "2026-04-30",
+      "amount": 23100.0,
+      "paid_date": "2026-05-04",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10039",
+      "customer_id": "C04",
+      "issue_date": "2026-03-19",
+      "due_date": "2026-04-02",
+      "amount": 34800.0,
+      "paid_date": "2026-04-10",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10040",
+      "customer_id": "C04",
+      "issue_date": "2026-02-19",
+      "due_date": "2026-03-05",
+      "amount": 27100.0,
+      "paid_date": "2026-03-08",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10041",
+      "customer_id": "C04",
+      "issue_date": "2026-01-21",
+      "due_date": "2026-02-04",
+      "amount": 21100.0,
+      "paid_date": "2026-02-09",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10042",
+      "customer_id": "C04",
+      "issue_date": "2025-12-24",
+      "due_date": "2026-01-07",
+      "amount": 34000.0,
+      "paid_date": "2026-01-14",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10043",
+      "customer_id": "C04",
+      "issue_date": "2025-11-26",
+      "due_date": "2025-12-10",
+      "amount": 34700.0,
+      "paid_date": "2025-12-14",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10044",
+      "customer_id": "C04",
+      "issue_date": "2025-10-29",
+      "due_date": "2025-11-12",
+      "amount": 30100.0,
+      "paid_date": "2025-11-12",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10045",
+      "customer_id": "C04",
+      "issue_date": "2025-09-30",
+      "due_date": "2025-10-14",
+      "amount": 36200.0,
+      "paid_date": "2025-10-22",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10046",
+      "customer_id": "C04",
+      "issue_date": "2025-09-02",
+      "due_date": "2025-09-16",
+      "amount": 30100.0,
+      "paid_date": "2025-09-23",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10047",
+      "customer_id": "C04",
+      "issue_date": "2025-08-05",
+      "due_date": "2025-08-19",
+      "amount": 23900.0,
+      "paid_date": "2025-08-25",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10048",
+      "customer_id": "C04",
+      "issue_date": "2025-07-08",
+      "due_date": "2025-07-22",
+      "amount": 38200.0,
+      "paid_date": "2025-07-29",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10049",
+      "customer_id": "C05",
+      "issue_date": "2026-07-26",
+      "due_date": "2026-08-09",
+      "amount": 26500.0,
+      "paid_date": "2026-08-13",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10050",
+      "customer_id": "C05",
+      "issue_date": "2026-05-18",
+      "due_date": "2026-06-01",
+      "amount": 24800.0,
+      "paid_date": "2026-06-02",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10051",
+      "customer_id": "C05",
+      "issue_date": "2026-03-11",
+      "due_date": "2026-03-25",
+      "amount": 32300.0,
+      "paid_date": "2026-03-28",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10052",
+      "customer_id": "C05",
+      "issue_date": "2026-01-01",
+      "due_date": "2026-01-15",
+      "amount": 29600.0,
+      "paid_date": "2026-01-18",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10053",
+      "customer_id": "C05",
+      "issue_date": "2025-10-25",
+      "due_date": "2025-11-08",
+      "amount": 26000.0,
+      "paid_date": "2025-11-11",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10054",
+      "customer_id": "C05",
+      "issue_date": "2025-08-17",
+      "due_date": "2025-08-31",
+      "amount": 18700.0,
+      "paid_date": "2025-09-03",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10055",
+      "customer_id": "C06",
+      "issue_date": "2026-08-27",
+      "due_date": "2026-09-10",
+      "amount": 15400.0,
+      "paid_date": "2026-09-14",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10056",
+      "customer_id": "C06",
+      "issue_date": "2026-07-21",
+      "due_date": "2026-08-04",
+      "amount": 12200.0,
+      "paid_date": "2026-08-05",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10057",
+      "customer_id": "C06",
+      "issue_date": "2026-06-14",
+      "due_date": "2026-06-28",
+      "amount": 15200.0,
+      "paid_date": "2026-07-04",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10058",
+      "customer_id": "C06",
+      "issue_date": "2026-05-08",
+      "due_date": "2026-05-22",
+      "amount": 9600.0,
+      "paid_date": "2026-05-28",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10059",
+      "customer_id": "C06",
+      "issue_date": "2026-04-01",
+      "due_date": "2026-04-15",
+      "amount": 15300.0,
+      "paid_date": "2026-04-17",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10060",
+      "customer_id": "C06",
+      "issue_date": "2026-02-23",
+      "due_date": "2026-03-09",
+      "amount": 15100.0,
+      "paid_date": "2026-03-13",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10061",
+      "customer_id": "C06",
+      "issue_date": "2026-01-17",
+      "due_date": "2026-01-31",
+      "amount": 13500.0,
+      "paid_date": "2026-02-05",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10062",
+      "customer_id": "C06",
+      "issue_date": "2025-12-11",
+      "due_date": "2025-12-25",
+      "amount": 11300.0,
+      "paid_date": "2025-12-27",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10063",
+      "customer_id": "C06",
+      "issue_date": "2025-11-04",
+      "due_date": "2025-11-18",
+      "amount": 14900.0,
+      "paid_date": "2025-11-22",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10064",
+      "customer_id": "C06",
+      "issue_date": "2025-09-28",
+      "due_date": "2025-10-12",
+      "amount": 11700.0,
+      "paid_date": "2025-10-15",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10065",
+      "customer_id": "C06",
+      "issue_date": "2025-08-22",
+      "due_date": "2025-09-05",
+      "amount": 8600.0,
+      "paid_date": "2025-09-10",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10066",
+      "customer_id": "C06",
+      "issue_date": "2025-07-16",
+      "due_date": "2025-07-30",
+      "amount": 12400.0,
+      "paid_date": "2025-08-04",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10067",
+      "customer_id": "C07",
+      "issue_date": "2026-08-15",
+      "due_date": "2026-08-29",
+      "amount": 45000.0,
+      "paid_date": "2026-09-25",
+      "reminders_sent": 1
+    },
+    {
+      "invoice_no": "F-10068",
+      "customer_id": "C07",
+      "issue_date": "2026-06-28",
+      "due_date": "2026-07-12",
+      "amount": 29400.0,
+      "paid_date": "2026-08-08",
+      "reminders_sent": 1
+    },
+    {
+      "invoice_no": "F-10069",
+      "customer_id": "C07",
+      "issue_date": "2026-05-11",
+      "due_date": "2026-05-25",
+      "amount": 35900.0,
+      "paid_date": "2026-06-24",
+      "reminders_sent": 1
+    },
+    {
+      "invoice_no": "F-10070",
+      "customer_id": "C07",
+      "issue_date": "2026-03-24",
+      "due_date": "2026-04-07",
+      "amount": 40300.0,
+      "paid_date": "2026-05-05",
+      "reminders_sent": 1
+    },
+    {
+      "invoice_no": "F-10071",
+      "customer_id": "C07",
+      "issue_date": "2026-02-04",
+      "due_date": "2026-02-18",
+      "amount": 40900.0,
+      "paid_date": "2026-03-16",
+      "reminders_sent": 1
+    },
+    {
+      "invoice_no": "F-10072",
+      "customer_id": "C07",
+      "issue_date": "2025-12-18",
+      "due_date": "2026-01-01",
+      "amount": 45400.0,
+      "paid_date": "2026-02-08",
+      "reminders_sent": 1
+    },
+    {
+      "invoice_no": "F-10073",
+      "customer_id": "C07",
+      "issue_date": "2025-10-31",
+      "due_date": "2025-11-14",
+      "amount": 33800.0,
+      "paid_date": "2025-12-21",
+      "reminders_sent": 1
+    },
+    {
+      "invoice_no": "F-10074",
+      "customer_id": "C07",
+      "issue_date": "2025-09-13",
+      "due_date": "2025-09-27",
+      "amount": 39400.0,
+      "paid_date": "2025-10-16",
+      "reminders_sent": 1
+    },
+    {
+      "invoice_no": "F-10075",
+      "customer_id": "C07",
+      "issue_date": "2025-07-27",
+      "due_date": "2025-08-10",
+      "amount": 43800.0,
+      "paid_date": "2025-09-03",
+      "reminders_sent": 1
+    },
+    {
+      "invoice_no": "F-10076",
+      "customer_id": "C08",
+      "issue_date": "2026-07-14",
+      "due_date": "2026-07-28",
+      "amount": 12800.0,
+      "paid_date": "2026-08-13",
+      "reminders_sent": 1
+    },
+    {
+      "invoice_no": "F-10077",
+      "customer_id": "C08",
+      "issue_date": "2026-04-25",
+      "due_date": "2026-05-09",
+      "amount": 10300.0,
+      "paid_date": "2026-05-15",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10078",
+      "customer_id": "C08",
+      "issue_date": "2026-02-04",
+      "due_date": "2026-02-18",
+      "amount": 15300.0,
+      "paid_date": "2026-03-10",
+      "reminders_sent": 1
+    },
+    {
+      "invoice_no": "F-10079",
+      "customer_id": "C08",
+      "issue_date": "2025-11-16",
+      "due_date": "2025-11-30",
+      "amount": 15900.0,
+      "paid_date": "2025-12-13",
+      "reminders_sent": 1
+    },
+    {
+      "invoice_no": "F-10080",
+      "customer_id": "C08",
+      "issue_date": "2025-08-28",
+      "due_date": "2025-09-11",
+      "amount": 16500.0,
+      "paid_date": "2025-09-24",
+      "reminders_sent": 1
+    },
+    {
+      "invoice_no": "F-10081",
+      "customer_id": "C09",
+      "issue_date": "2026-09-07",
+      "due_date": "2026-09-21",
+      "amount": 9200.0,
+      "paid_date": "2026-09-22",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10082",
+      "customer_id": "C09",
+      "issue_date": "2026-08-13",
+      "due_date": "2026-08-27",
+      "amount": 7100.0,
+      "paid_date": "2026-08-28",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10083",
+      "customer_id": "C09",
+      "issue_date": "2026-07-19",
+      "due_date": "2026-08-02",
+      "amount": 11000.0,
+      "paid_date": "2026-08-03",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10084",
+      "customer_id": "C09",
+      "issue_date": "2026-06-23",
+      "due_date": "2026-07-07",
+      "amount": 6700.0,
+      "paid_date": "2026-07-09",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10085",
+      "customer_id": "C09",
+      "issue_date": "2026-05-29",
+      "due_date": "2026-06-12",
+      "amount": 6800.0,
+      "paid_date": "2026-06-13",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10086",
+      "customer_id": "C09",
+      "issue_date": "2026-05-04",
+      "due_date": "2026-05-18",
+      "amount": 9800.0,
+      "paid_date": "2026-05-18",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10087",
+      "customer_id": "C09",
+      "issue_date": "2026-04-09",
+      "due_date": "2026-04-23",
+      "amount": 6800.0,
+      "paid_date": "2026-04-23",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10088",
+      "customer_id": "C09",
+      "issue_date": "2026-03-14",
+      "due_date": "2026-03-28",
+      "amount": 10400.0,
+      "paid_date": "2026-03-28",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10089",
+      "customer_id": "C09",
+      "issue_date": "2026-02-17",
+      "due_date": "2026-03-03",
+      "amount": 8900.0,
+      "paid_date": "2026-03-04",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10090",
+      "customer_id": "C09",
+      "issue_date": "2026-01-23",
+      "due_date": "2026-02-06",
+      "amount": 11000.0,
+      "paid_date": "2026-02-08",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10091",
+      "customer_id": "C09",
+      "issue_date": "2025-12-29",
+      "due_date": "2026-01-12",
+      "amount": 6300.0,
+      "paid_date": "2026-01-13",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10092",
+      "customer_id": "C09",
+      "issue_date": "2025-12-03",
+      "due_date": "2025-12-17",
+      "amount": 8400.0,
+      "paid_date": "2025-12-17",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10093",
+      "customer_id": "C09",
+      "issue_date": "2025-11-08",
+      "due_date": "2025-11-22",
+      "amount": 7800.0,
+      "paid_date": "2025-11-24",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10094",
+      "customer_id": "C09",
+      "issue_date": "2025-10-14",
+      "due_date": "2025-10-28",
+      "amount": 10100.0,
+      "paid_date": "2025-10-28",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10095",
+      "customer_id": "C09",
+      "issue_date": "2025-09-19",
+      "due_date": "2025-10-03",
+      "amount": 9900.0,
+      "paid_date": "2025-10-03",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10096",
+      "customer_id": "C09",
+      "issue_date": "2025-08-24",
+      "due_date": "2025-09-07",
+      "amount": 8900.0,
+      "paid_date": "2025-09-07",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10097",
+      "customer_id": "C09",
+      "issue_date": "2025-07-30",
+      "due_date": "2025-08-13",
+      "amount": 6600.0,
+      "paid_date": "2025-08-14",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10098",
+      "customer_id": "C09",
+      "issue_date": "2025-07-05",
+      "due_date": "2025-07-19",
+      "amount": 10300.0,
+      "paid_date": "2025-07-20",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10099",
+      "customer_id": "C10",
+      "issue_date": "2026-08-20",
+      "due_date": "2026-09-03",
+      "amount": 32900.0,
+      "paid_date": "2026-09-25",
+      "reminders_sent": 1
+    },
+    {
+      "invoice_no": "F-10100",
+      "customer_id": "C10",
+      "issue_date": "2026-07-07",
+      "due_date": "2026-07-21",
+      "amount": 44400.0,
+      "paid_date": "2026-08-09",
+      "reminders_sent": 1
+    },
+    {
+      "invoice_no": "F-10101",
+      "customer_id": "C10",
+      "issue_date": "2026-05-25",
+      "due_date": "2026-06-08",
+      "amount": 33000.0,
+      "paid_date": "2026-07-02",
+      "reminders_sent": 1
+    },
+    {
+      "invoice_no": "F-10102",
+      "customer_id": "C10",
+      "issue_date": "2026-04-11",
+      "due_date": "2026-04-25",
+      "amount": 45200.0,
+      "paid_date": "2026-05-09",
+      "reminders_sent": 1
+    },
+    {
+      "invoice_no": "F-10103",
+      "customer_id": "C10",
+      "issue_date": "2026-02-26",
+      "due_date": "2026-03-12",
+      "amount": 33300.0,
+      "paid_date": "2026-03-31",
+      "reminders_sent": 1
+    },
+    {
+      "invoice_no": "F-10104",
+      "customer_id": "C10",
+      "issue_date": "2026-01-14",
+      "due_date": "2026-01-28",
+      "amount": 54800.0,
+      "paid_date": "2026-02-13",
+      "reminders_sent": 1
+    },
+    {
+      "invoice_no": "F-10105",
+      "customer_id": "C10",
+      "issue_date": "2025-12-01",
+      "due_date": "2025-12-15",
+      "amount": 46900.0,
+      "paid_date": "2025-12-21",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10106",
+      "customer_id": "C10",
+      "issue_date": "2025-10-18",
+      "due_date": "2025-11-01",
+      "amount": 47100.0,
+      "paid_date": "2025-11-27",
+      "reminders_sent": 1
+    },
+    {
+      "invoice_no": "F-10107",
+      "customer_id": "C10",
+      "issue_date": "2025-09-05",
+      "due_date": "2025-09-19",
+      "amount": 49200.0,
+      "paid_date": "2025-10-09",
+      "reminders_sent": 1
+    },
+    {
+      "invoice_no": "F-10108",
+      "customer_id": "C10",
+      "issue_date": "2025-07-23",
+      "due_date": "2025-08-06",
+      "amount": 46800.0,
+      "paid_date": "2025-08-24",
+      "reminders_sent": 1
+    },
+    {
+      "invoice_no": "F-10109",
+      "customer_id": "C11",
+      "issue_date": "2026-06-28",
+      "due_date": "2026-07-12",
+      "amount": 800.0,
+      "paid_date": "2026-07-20",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10110",
+      "customer_id": "C11",
+      "issue_date": "2026-03-24",
+      "due_date": "2026-04-07",
+      "amount": 600.0,
+      "paid_date": "2026-04-18",
+      "reminders_sent": 1
+    },
+    {
+      "invoice_no": "F-10111",
+      "customer_id": "C11",
+      "issue_date": "2025-12-18",
+      "due_date": "2026-01-01",
+      "amount": 800.0,
+      "paid_date": "2026-01-09",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10112",
+      "customer_id": "C11",
+      "issue_date": "2025-09-13",
+      "due_date": "2025-09-27",
+      "amount": 700.0,
+      "paid_date": "2025-10-07",
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10113",
+      "customer_id": "C01",
+      "issue_date": "2026-10-30",
+      "due_date": "2026-11-13",
+      "amount": 62500.0,
+      "paid_date": null,
+      "reminders_sent": 1,
+      "last_customer_contact": null
+    },
+    {
+      "invoice_no": "F-10114",
+      "customer_id": "C02",
+      "issue_date": "2026-11-13",
+      "due_date": "2026-11-27",
+      "amount": 8900.0,
+      "paid_date": null,
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10115",
+      "customer_id": "C03",
+      "issue_date": "2026-10-01",
+      "due_date": "2026-10-15",
+      "amount": 34200.0,
+      "paid_date": null,
+      "reminders_sent": 2,
+      "promise_date": "2026-11-11",
+      "promise_broken": true,
+      "last_customer_contact": "2026-11-05"
+    },
+    {
+      "invoice_no": "F-10116",
+      "customer_id": "C04",
+      "issue_date": "2026-10-23",
+      "due_date": "2026-11-06",
+      "amount": 31000.0,
+      "paid_date": null,
+      "reminders_sent": 1,
+      "last_customer_contact": "2026-11-25"
+    },
+    {
+      "invoice_no": "F-10117",
+      "customer_id": "C04",
+      "issue_date": "2026-11-06",
+      "due_date": "2026-11-20",
+      "amount": 33500.0,
+      "paid_date": null,
+      "reminders_sent": 1,
+      "last_customer_contact": "2026-11-25"
+    },
+    {
+      "invoice_no": "F-10118",
+      "customer_id": "C04",
+      "issue_date": "2026-11-14",
+      "due_date": "2026-11-28",
+      "amount": 31500.0,
+      "paid_date": null,
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10119",
+      "customer_id": "C05",
+      "issue_date": "2026-10-27",
+      "due_date": "2026-11-10",
+      "amount": 27000.0,
+      "paid_date": null,
+      "reminders_sent": 1,
+      "disputed": true,
+      "dispute_reason": "Kunden mener leveransen manglet to av fem avtalte videoer."
+    },
+    {
+      "invoice_no": "F-10120",
+      "customer_id": "C06",
+      "issue_date": "2026-11-05",
+      "due_date": "2026-11-19",
+      "amount": 11800.0,
+      "paid_date": null,
+      "reminders_sent": 1,
+      "promise_date": "2026-12-04",
+      "last_customer_contact": "2026-11-29"
+    },
+    {
+      "invoice_no": "F-10121",
+      "customer_id": "C07",
+      "issue_date": "2026-11-26",
+      "due_date": "2026-12-10",
+      "amount": 48000.0,
+      "paid_date": null,
+      "reminders_sent": 0
+    },
+    {
+      "invoice_no": "F-10122",
+      "customer_id": "C08",
+      "issue_date": "2026-09-16",
+      "due_date": "2026-09-30",
+      "amount": 15400.0,
+      "paid_date": null,
+      "reminders_sent": 2,
+      "last_customer_contact": null
+    },
+    {
+      "invoice_no": "F-10123",
+      "customer_id": "C10",
+      "issue_date": "2026-10-08",
+      "due_date": "2026-10-22",
+      "amount": 41250.0,
+      "paid_date": null,
+      "reminders_sent": 2,
+      "last_customer_contact": null
+    },
+    {
+      "invoice_no": "F-10124",
+      "customer_id": "C11",
+      "issue_date": "2026-10-13",
+      "due_date": "2026-10-27",
+      "amount": 650.0,
+      "paid_date": null,
+      "reminders_sent": 2,
+      "last_customer_contact": null
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+mcp>=2.3,<3
+pydantic>=2.7
+rich>=13
+anthropic>=0.40   # bare nødvendig med --llm
+pytest>=8

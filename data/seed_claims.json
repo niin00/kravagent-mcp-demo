@@ -1,0 +1,19 @@
+{
+  "claims": [
+    {
+      "claim_id": "clm_seed00stryn",
+      "creditor_reference": "F-10123",
+      "debtor": {
+        "name": "Stryn Transport AS",
+        "org_no": "913052714",
+        "email": "faktura@stryn.example"
+      },
+      "principal_amount": 41250.0,
+      "currency": "NOK",
+      "invoice_date": "2026-10-08",
+      "due_date": "2026-10-22",
+      "description": "Overlevert manuelt forrige uke",
+      "age_offset_days": 16
+    }
+  ]
+}

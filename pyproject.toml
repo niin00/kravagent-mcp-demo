@@ -1,0 +1,14 @@
+[project]
+name = "kravagent-mcp-demo"
+version = "0.1.0"
+description = "Kravagent som foreslår én forklart handling per kunde og overleverer krav over MCP etter menneskelig godkjenning"
+requires-python = ">=3.11"
+dependencies = ["mcp>=2.3,<3", "pydantic>=2.7", "rich>=13"]
+
+[project.optional-dependencies]
+llm = ["anthropic>=0.40"]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

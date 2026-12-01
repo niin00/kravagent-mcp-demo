@@ -1,0 +1,40 @@
+# Kopier til config.toml for å endre. Uten config.toml brukes denne filen.
+
+[source]
+ledger = "data/ledger.json"
+# today = "2026-12-01"   # standard: as_of i datafilen
+
+[server]
+# Mock-serveren startes som underprosess og snakkes med over MCP stdio.
+transport = "stdio"
+command = "python"
+args = ["-m", "mock_server.server"]
+
+# Ekte server (når tilgang foreligger) – kommenter inn og kommenter ut stdio-linjene:
+# transport = "http"
+# url = "https://<server>/mcp"
+# token_env = "AUDUN_API_TOKEN"
+
+[server.env]
+# Simulert tid i mocken: ett sekund = én dag. 0 = statisk.
+MOCK_DAYS_PER_SECOND = "1"
+
+[tools]
+# Logisk navn i agenten = verktøynavn på serveren.
+# Kjør `python -m agent inspect` mot ekte server og juster høyresiden.
+create_claim = "create_claim"
+list_claims = "list_claims"
+get_claim_status = "get_claim_status"
+
+[thresholds]
+handover_min_days = 30        # dager over forfall før overlevering vurderes
+handover_min_reminders = 2    # påminnelser som må være sendt
+no_response_days = 14         # dager uten kontakt som regnes som «ingen respons»
+min_claim_amount = 1000       # under dette: siste påminnelse i stedet for inkasso
+high_value = 50000            # beløp der en telefon er verdt det
+call_min_days = 14
+plan_min_invoices = 2
+plan_min_total = 50000
+chronic_avg_days_late = 20    # historisk snitt som utløser strengere betingelser
+chronic_late_share = 0.5
+chronic_min_history = 4
