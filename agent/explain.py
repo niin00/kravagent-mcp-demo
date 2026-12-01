@@ -20,8 +20,25 @@ from .policy import Recommendation
 _NUM = re.compile(r"\d{1,3}(?:[  ]\d{3})+(?!\d)|\d+")
 
 
+# Tallord som tall. «en» og «ett» er med vilje utelatt: de er også ubestemt
+# artikkel («en forglemmelse», «ett år») og ville gitt falske treff. Den
+# aksenterte «én» er entydig tall og er med.
+_WORDS = {
+    "null": 0, "én": 1, "to": 2, "tre": 3, "fire": 4, "fem": 5, "seks": 6,
+    "sju": 7, "syv": 7, "åtte": 8, "ni": 9, "ti": 10, "elleve": 11, "tolv": 12,
+}
+_WORD = re.compile(r"\b(" + "|".join(_WORDS) + r")\b", re.IGNORECASE)
+
+
 def numbers_in(text: str) -> set[str]:
-    """Alle tall i en tekst, normalisert (tusenskille og ledende nuller fjernet)."""
+    """Alle tall i en tekst, som sifre. Hele tallord («fire», «Tre») regnes
+    også med, så modellen ikke kan smugle inn et tall ved å skrive det med
+    bokstaver."""
+    return _digits_in(text) | {str(_WORDS[w.lower()]) for w in _WORD.findall(text)}
+
+
+def _digits_in(text: str) -> set[str]:
+    """Sifrede tall, normalisert (tusenskille og ledende nuller fjernet)."""
     return {re.sub(r"[  ]", "", m).lstrip("0") or "0" for m in _NUM.findall(text)}
 
 
@@ -60,7 +77,9 @@ SYSTEM = (
     "Handlingen er allerede valgt; du skal ikke endre eller stille spørsmål ved den. "
     "Skriv 2–3 korte setninger på norsk bokmål: hvorfor denne handlingen, og hvorfor "
     "ikke alternativene. Bruk bare fakta og tall fra bevislisten. Ikke finn på tall, "
-    "datoer, navn eller juridiske påstander. Saklig tone, ingen overskrifter."
+    "datoer, navn eller juridiske påstander. Saklig tone, ingen overskrifter. "
+    "Hvis listen over alternativer er «(ingen)», skal du ikke nevne alternativer "
+    "i det hele tatt."
 )
 
 

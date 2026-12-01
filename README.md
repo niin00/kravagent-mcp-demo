@@ -28,7 +28,7 @@ python -m agent run --dry-run                          # approve anything, nothi
 python -m agent run --non-interactive --approve C03    # scripted run
 ANTHROPIC_API_KEY=... python -m agent run --llm        # Claude writes the explanations
 python -m agent inspect                                # list the server's tools and schemas
-pytest                                                 # 36 tests, incl. end-to-end over MCP
+pytest                                                 # 40 tests, incl. end-to-end over MCP
 ```
 
 ## What happens

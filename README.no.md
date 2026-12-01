@@ -26,7 +26,7 @@ python -m agent run --dry-run                          # godkjenn alt du vil, in
 python -m agent run --non-interactive --approve C03    # skriptet kjøring
 ANTHROPIC_API_KEY=... python -m agent run --llm        # Claude skriver forklaringene
 python -m agent inspect                                # vis verktøy og skjema fra serveren
-pytest                                                 # 36 tester, inkl. ende-til-ende over MCP
+pytest                                                 # 40 tester, inkl. ende-til-ende over MCP
 ```
 
 ## Hva som skjer

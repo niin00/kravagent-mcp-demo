@@ -4,7 +4,7 @@ from pathlib import Path
 
 import pytest
 
-from agent.explain import explain, numbers_in, template
+from agent.explain import SYSTEM, explain, numbers_in, template
 from agent.ledger import build_snapshots, load_ledger
 from agent.policy import Action, Thresholds, recommend
 
@@ -91,6 +91,31 @@ class FakeLLM:
 
 def test_numbers_in_handles_thousands_and_dates():
     assert numbers_in("62 500 kr innen 04.12.2026") == {"62500", "4", "12", "2026"}
+
+
+def test_numbers_in_normalizes_number_words():
+    assert numbers_in("Fire fakturaer og åtte dager, ti til") == {"4", "8", "10"}
+    # «en» er ubestemt artikkel og skal ikke bli til 1; «én» er tall.
+    assert numbers_in("en forglemmelse") == set()
+    assert numbers_in("bare én faktura") == {"1"}
+    assert numbers_in("treffsikker") == set()  # hele ord, ikke delstrenger
+
+
+def test_llm_text_rejected_when_it_spells_out_unknown_number(recs):
+    ex = explain(recs["C03"], FakeLLM("Kunden har fire fakturaer til forfall på 34 200 kr."))
+    assert ex.source.startswith("mal (llm avvist")
+    assert "4" in ex.source
+
+
+def test_llm_text_accepts_spelled_out_number_present_in_evidence(recs):
+    r = recs["C04"]
+    assert "3" in numbers_in(" ".join(r.evidence))
+    ex = explain(r, FakeLLM("Kunden har tre forfalte fakturaer på til sammen 96 000 kr."))
+    assert ex.source == "llm"
+
+
+def test_system_prompt_forbids_alternatives_when_none():
+    assert "(ingen)" in SYSTEM
 
 
 def test_llm_text_used_when_grounded(recs):
