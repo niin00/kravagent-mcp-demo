@@ -1,5 +1,7 @@
 # Debt-collection agent over MCP – demo
 
+![Demo: the agent proposes, a human approves](demo/demo.gif)
+
 *[Norsk versjon](README.no.md)*
 
 A small agent that goes through a creditor's customer list, proposes **one explained action per customer**, and only hands claims over to debt collection after a human has approved it. The agent talks to the claims server over **MCP**, here a mock server with three tools: create claim, list claims and get claim status.

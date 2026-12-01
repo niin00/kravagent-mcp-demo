@@ -14,3 +14,5 @@ Forberedelse: `python -m agent reset`, terminal på ca. 110 kolonner, stor skrif
 | 85–90 s | `python -m agent inspect` | «For å koble på den ekte serveren bytter man transport i config og justerer verktøynavnene. Resten står urørt.» |
 
 Valgfritt: kjør med `--llm` for å vise at Claude skriver forklaringen og at teksten kontrolleres mot tallene i bevisene.
+
+Demoen (`demo/demo.mp4` og `demo/demo.gif`) lages skriptet med [VHS](https://github.com/charmbracelet/vhs): `vhs demo/demo.tape`. Opptaket bruker malforklaringer (ikke `--llm`), svarer g/h/a på kortene og viser `status` etter noen sekunder.

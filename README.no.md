@@ -1,5 +1,7 @@
 # Kravagent over MCP – demo
 
+![Demo: agenten foreslår, et menneske godkjenner](demo/demo.gif)
+
 *[English version](README.md)*
 
 En liten agent som går gjennom en kreditors kundeliste, foreslår **én forklart handling per kunde**, og bare overleverer krav til inkasso etter at et menneske har godkjent det. Agenten snakker med kravserveren over **MCP**, mot en mock-server med tre verktøy: opprett krav, list krav og hent status.
